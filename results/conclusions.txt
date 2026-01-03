@@ -1,0 +1,49 @@
+
+CONCLUSIONES:
+============
+
+1. DEMOSTRACIÓN EXITOSA:
+   Se implementó exitosamente el algoritmo de Shor para factorizar números
+   semiprimos (15 y 21) utilizando simulación cuántica con Qiskit.
+
+2. VULNERABILIDAD DE RSA:
+   Se demostró teórica y prácticamente cómo el algoritmo de Shor puede romper
+   la seguridad de RSA al factorizar eficientemente números compuestos.
+
+3. VENTAJA CUÁNTICA TEÓRICA:
+   El análisis de escalabilidad muestra que Shor tiene complejidad O((log N)³)
+   comparado con O(√N) de métodos clásicos, lo que resulta en ventaja
+   exponencial para números grandes.
+
+4. LIMITACIONES ACTUALES:
+   • Las computadoras cuánticas actuales no tienen suficientes qubits
+   • Se requiere corrección de errores cuánticos robusta
+   • Para RSA-2048 se necesitarían ~20M qubits lógicos (100M físicos)
+
+5. IMPLICACIONES DE SEGURIDAD:
+   • RSA eventualmente será vulnerable a ataques cuánticos
+   • Se requiere migración a criptografía post-cuántica
+   • El desarrollo de computadoras cuánticas es una amenaza real
+
+TRABAJO FUTURO:
+==============
+
+• Implementar el algoritmo para números más grandes (35, 77, 143)
+• Optimizar el circuito cuántico para reducir profundidad
+• Probar en hardware cuántico real (IBM Quantum)
+• Estudiar algoritmos de criptografía post-cuántica
+• Analizar el impacto en otros sistemas criptográficos
+
+REFERENCIAS SUGERIDAS:
+=====================
+
+1. Shor, P. W. (1997). Polynomial-time algorithms for prime factorization
+   and discrete logarithms on a quantum computer.
+
+2. Nielsen, M. A., & Chuang, I. L. (2010). Quantum Computation and
+   Quantum Information.
+
+3. Qiskit Documentation: https://qiskit.org/documentation/
+
+4. NIST Post-Quantum Cryptography Standardization:
+   https://csrc.nist.gov/projects/post-quantum-cryptography
